@@ -91,6 +91,8 @@ jobs:
         run: Rscript -e 'tic::script()'
 
       - name: "[Stage] After Success"
+        env:
+          CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
         run: Rscript -e "tic::after_success()"
 
       - name: "[Stage] Upload R CMD check artifacts"
