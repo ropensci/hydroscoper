@@ -20,5 +20,6 @@
 ^\.ccache$
 ^\.github$
 ^tic\.R$
+^codecov\.yml$
 ^doc$
 ^Meta$
