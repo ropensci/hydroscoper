@@ -2,8 +2,6 @@
 ^\.Rproj\.user$
 ^README\.Rmd$
 ^README-.*\.png$
-^\.travis\.yml$
-^appveyor\.yml$
 ^cran-comments\.md$
 ^paper\.bib$
 ^paper\.md$
@@ -19,7 +17,6 @@
 ^CRAN-SUBMISSION$
 ^\.ccache$
 ^\.github$
-^tic\.R$
 ^codecov\.yml$
 ^doc$
 ^Meta$

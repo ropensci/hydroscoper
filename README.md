@@ -3,7 +3,7 @@ hydroscoper
 
 <!-- README.md is generated from README.Rmd. Please edit that file -->
 
-[![tic](https://github.com/ropensci/hydroscoper/workflows/tic/badge.svg?branch=master)](https://github.com/ropensci/hydroscoper/actions)
+[![R-CMD-check](https://github.com/ropensci/hydroscoper/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/ropensci/hydroscoper/actions/workflows/R-CMD-check.yaml)
 [![codecov](https://codecov.io/github/ropensci/hydroscoper/branch/master/graphs/badge.svg)](https://app.codecov.io/gh/ropensci/hydroscoper)
 [![minimal R
 version](https://img.shields.io/badge/R%3E%3D-4.6-6666ff.svg)](https://cran.r-project.org/)
@@ -73,6 +73,7 @@ Load libraries and get data:
 library(hydroscoper)
 library(tibble)
 library(ggplot2)
+#> Warning: package 'ggplot2' was built under R version 4.6.2
 
 ts_raw <- get_data(subdomain = "kyy", time_id = 56)
 ts_raw

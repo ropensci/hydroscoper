@@ -35,4 +35,4 @@ Suggests:
     rmarkdown (>= 2.32),
     testthat (>= 3.3.2)
 VignetteBuilder: knitr
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.2

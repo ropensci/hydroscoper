@@ -1,3 +1,8 @@
+# hydroscoper (development version)
+
+* Continuous integration now uses the standard `r-lib/actions` workflows
+  (R CMD check, test coverage, pkgdown) instead of `tic`.
+
 # hydroscoper 1.7.0 (Release date: 2024-07-19)
 
 * `pingr` dependency has been removed. The check if a sub-domain is alive is
